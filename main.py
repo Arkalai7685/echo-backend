@@ -11,7 +11,7 @@ import glob
 
 # 1. Configura tu API Key de Gemini
 # Pega tu clave que empieza con AQ... aquí
-API_KEY = "TU_CLAVE_API_DE_GEMINI_AQ_AQUI"
+API_KEY = "AQ.Ab8RN6I3eswU4vLJMj7QAQcMYn8LoUjpYOLzbhZkaxdN6nRA8A"
 
 app = FastAPI(title="SOP-BD API", version="1.0")
 
